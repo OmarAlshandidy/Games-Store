@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Document</title>
+</head>
+<body>
+<!-- start navbar -->
+<nav class="navbar navbar-expand-lg bg-black text-white p-2 rounded-1 fixed-top">
+  <div class="container">
+    <a class="navbar-brand text-white" href="#" ><img src="images/logo-sm.png"  alt=""></a>
+    <a class="navbar-brand text-white-50" href="#" >GAME REVIEWS</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link " aria-current="page" href="#">MMORPG
+          </a>
+        </li>
+        <li class="nav-item ">
+          <a class="nav-link " href="#">SAILING</a>
+        </li>
+        <li class="nav-item ">
+          <a class="nav-link " href="#">PERMADEATH</a>
+        </li>
+        
+        <li class="nav-item ">
+          <a class="nav-link " href="#">SUPERHERO</a>
+        </li>
+        
+        <li class="nav-item ">
+          <a class="nav-link " href="#">PIXEL</a>
+        </li>
+        
+      </ul>
+      
+    </div>
+  </div>
+</nav>
+<!-- end navbar -->
+<<div class="modal fade" id="gameModal" tabindex="-1" aria-labelledby="gameModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered" style="max-width: 50vw;">
+    <div class="modal-content bg-dark text-white rounded-4">
+      <div class="modal-header border-0">
+        <h5 class="modal-title fw-bold" id="gameModalLabel">Game Details</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body" id="modalBody">
+      </div>
+    </div>
+  </div>
+</div>
+
+
+   <main class="col-12 p-4 mt-5 ">
+      <!-- Cards Grid -->
+      <section id="gameCard">
+        <div class="container">
+          <div class="row g-4" id="rowBody"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+</div>
+
+    <script src="js/bootstrap.bundle.min.js"> </script>
+    <Script src="js/main.js"></Script>
+</body>
+</html>
